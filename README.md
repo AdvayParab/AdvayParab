@@ -47,6 +47,7 @@ I'm an AI engineer and Associate Forward Deployed Engineer with experience conne
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-245BCE?style=for-the-badge&logo=ultralytics&logoColor=white)
+![Ultralytics](https://img.shields.io/badge/Ultralytics-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -71,8 +72,62 @@ I'm an AI engineer and Associate Forward Deployed Engineer with experience conne
 
 ---
 
+## 🏅 Developer badges & learning credentials
+
+### Google Developer Program
+
+Community and activity milestones earned through the Google Developer Program. Select a badge to see the official badge description.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://developers.google.com/profile/badges/community/gear/arcade"><img src="https://developers.google.com/static/profile/badges/community/gear/arcade/badge.png" width="96" alt="Arcade - GEAR" /></a><br />
+      <strong>Arcade - GEAR</strong><br />
+      <sub>31 Dec 2026</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://developers.google.com/profile/badges/community/gear"><img src="https://developers.google.com/static/profile/badges/community/gear/badge.svg" width="96" alt="Gemini Agent Ready" /></a><br />
+      <strong>Gemini Agent Ready</strong><br />
+      <sub>16 Apr 2026</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://developers.google.com/profile/badges/community/innovators/cloud/2021_member"><img src="https://developers.google.com/static/profile/badges/community/innovators/cloud/2021_member/badge.svg" width="96" alt="Google Cloud Innovator" /></a><br />
+      <strong>Google Cloud Innovator</strong><br />
+      <sub>14 Apr 2025</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://developers.google.com/profile/badges/codelabs/first-codelab"><img src="https://developers.google.com/static/profile/badges/codelabs/first-codelab/badge.svg" width="96" alt="Codelab Completed" /></a><br />
+      <strong>Codelab Completed</strong><br />
+      <sub>Activity milestone</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://developers.google.com/profile/badges/profile/created-profile"><img src="https://developers.google.com/static/profile/badges/profile/created-profile/created_profile.svg" width="96" alt="Joined the Google Developer Program" /></a><br />
+      <strong>Joined the Google Developer Program</strong><br />
+      <sub>12 Jun 2023</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://developers.google.com/profile/badges/activity/android/install-android-studio"><img src="https://developers.google.com/static/profile/badges/activity/android/install-android-studio/badge.svg" width="96" alt="Android Studio User" /></a><br />
+      <strong>Android Studio User</strong><br />
+      <sub>12 Jun 2023</sub>
+    </td>
+  </tr>
+</table>
+
+### Additional learning credentials
+
+- **Anthropic — Introduction to Model Context Protocol** (Jun 2026)
+- **Postman — API Fundamentals Student Expert** (Feb 2026)
+
+[View certifications on my LinkedIn profile](https://www.linkedin.com/in/advay-krishnakant-parab-888015235/)
+
+---
+
 ## 🎯 What I'm exploring
 
 Agent orchestration · AI evaluation · retrieval quality · reliable Python services · customer-focused AI engineering
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 <p align="center"><i>Making AI useful by connecting intelligence to real systems.</i></p>
